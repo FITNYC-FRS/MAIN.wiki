@@ -5,6 +5,6 @@ Here you can find main points of navigation to get to resources and code related
 **CURRENT TOPICS COVERED:**
 \
 [Arduino](../tree/master/ARDUINO)\
-[Augmented Reality](/..tree/master/AR)\
+[Augmented Reality](..tree/master/AR)\
 [Virtual Reality](..tree/master/VR)
  
