@@ -4,7 +4,7 @@ Here you can find main points of navigation to get to resources and code related
 
 **CURRENT TOPICS COVERED:**
 \
-[Arduino](/ARDUINO)\
+[Arduino](FITNYC-FRS/MAIN/ARDUINO)\
 [Augmented Reality](/AR)\
 [Virtual Reality](/VR)
  
