@@ -4,7 +4,7 @@ Here you can find main points of navigation to get to resources and code related
 
 **CURRENT TOPICS COVERED:**
 \
-[Arduino](FITNYC-FRS/MAIN/ARDUINO)\
-[Augmented Reality](/AR)\
-[Virtual Reality](/VR)
+[Arduino](http://github.com/FITNYC-FRS/MAIN/ARDUINO)\
+[Augmented Reality](http://github.com/FITNYC-FRS/MAIN/AR)\
+[Virtual Reality](http://github.com/FITNYC-FRS/MAIN/VR)
  
